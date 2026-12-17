@@ -1,4 +1,5 @@
 // Pump.fun 6H paper sprint — Dec 17 round. Paper money, deterministic.
+// Revision: 24-trade cap kept after local grading beat 22.
 //
 // Design notes (from grading earlier rounds on the dev window):
 //   * Momentum / breakout entries taken minutes after launch, and any
